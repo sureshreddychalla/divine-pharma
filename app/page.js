@@ -145,13 +145,16 @@ export default function Home() {
       <header className="header">
         <div className="container nav">
 
-          <a href="#home" className="brand">
-            <div className="brand-icon">D</div>
-
-            <div>
-              <strong>DIVINE PHARMA</strong>
-              <small>QUALITY · TRUST · EXCELLENCE</small>
-            </div>
+          <a
+            href="#home"
+            className="brand"
+            aria-label="Divine Pharma home"
+          >
+            <img
+              src="/divine-pharma-logo.webp"
+              alt="Divine Pharma logo"
+              className="brand-logo"
+            />
           </a>
 
           <nav className="nav-links">
@@ -785,15 +788,11 @@ export default function Home() {
 
         <div className="container footer-inner">
 
-          <a href="#home" className="brand">
-
-            <div className="brand-icon">D</div>
-
-            <div>
-              <strong>DIVINE PHARMA</strong>
-              <small>QUALITY · TRUST · EXCELLENCE</small>
-            </div>
-
+          <a
+            href="#home"
+            className="brand"
+            aria-label="Divine Pharma home"
+          >
           </a>
 
           <p>

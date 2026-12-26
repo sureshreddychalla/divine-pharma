@@ -6,14 +6,14 @@
 @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap');
 
 :root {
-  --primary: #176c66;
-  --primary-dark: #173d39;
-  --primary-light: #eaf4f1;
-  --text: #173d39;
-  --muted: #718582;
+  --primary: #155EEF;
+  --primary-dark: #102A56;
+  --primary-light: #EAF2FF;
+  --text: #102A56;
+  --muted: #68778F;
   --background: #ffffff;
-  --border: #e3eeeb;
-  --soft-background: #f5f8f7;
+  --border: #DFE7F2;
+  --soft-background: #F4F7FC;
 }
 
 * {
@@ -130,7 +130,7 @@ button {
 }
 
 .nav-links a {
-  color: #526763;
+  color: #52627A;
   font-size: 13px;
   font-weight: 600;
   transition: color 0.3s;
@@ -182,7 +182,7 @@ button {
 }
 
 .secondary-button {
-  border: 1px solid #d5e4df;
+  border: 1px solid #DFE7F2;
   color: var(--primary-dark);
   background: white;
 }
@@ -201,9 +201,9 @@ button {
   overflow: hidden;
   background: linear-gradient(
     115deg,
-    #f5faf8 0%,
+    #F4F7FC 0%,
     #ffffff 55%,
-    #edf6f2 100%
+    #EAF2FF 100%
   );
   padding-top: 95px;
 }
@@ -213,7 +213,7 @@ button {
   width: 500px;
   height: 500px;
   border-radius: 50%;
-  background: rgba(23,108,102,0.07);
+  background: rgba(21,94,239,0.07);
   filter: blur(100px);
   right: -100px;
   top: 0;
@@ -312,9 +312,9 @@ button {
   min-height: 340px;
   padding: 35px;
   border-radius: 15px;
-  background: linear-gradient(145deg, #176c66, #173d39);
+  background: linear-gradient(145deg, #155EEF, #102A56);
   color: white;
-  box-shadow: 0 25px 65px rgba(23,61,57,0.2);
+  box-shadow: 0 25px 65px rgba(16,42,86,0.20);
   display: flex;
   flex-direction: column;
   justify-content: center;
@@ -322,14 +322,14 @@ button {
 
 .molecule {
   font-size: 52px;
-  color: #9ed8c5;
+  color: #B8D0FF;
   margin-bottom: 20px;
 }
 
 .hero-card > span {
   font-size: 10px;
   letter-spacing: 3px;
-  color: #b9ded2;
+  color: #D5E2FF;
 }
 
 .hero-card h2 {
@@ -340,7 +340,7 @@ button {
 }
 
 .hero-card p {
-  color: #c6ded7;
+  color: #DCE7FF;
   font-size: 12px;
   line-height: 1.7;
 }
@@ -363,7 +363,7 @@ button {
 .visual-circle {
   position: absolute;
   border-radius: 50%;
-  border: 1px solid rgba(23,108,102,0.2);
+  border: 1px solid rgba(21,94,239,0.20);
 }
 
 .circle-one {
@@ -385,7 +385,7 @@ button {
   background: white;
   padding: 17px 22px;
   border-radius: 9px;
-  box-shadow: 0 12px 35px rgba(23,61,57,0.12);
+  box-shadow: 0 12px 35px rgba(16,42,86,0.12);
   color: var(--muted);
   font-size: 11px;
 }
@@ -401,7 +401,7 @@ button {
   display: inline-block;
   width: 7px;
   height: 7px;
-  background: #38a779;
+  background: #3B82F6;
   border-radius: 50%;
   margin-right: 7px;
 }
@@ -425,7 +425,7 @@ button {
   font-size: 10px;
   letter-spacing: 1.2px;
   font-weight: 700;
-  color: #d1e4dc;
+  color: #DCE7FF;
 }
 
 /* =========================================
@@ -531,12 +531,12 @@ button {
 
 .product-card:hover {
   transform: translateY(-6px);
-  box-shadow: 0 15px 35px rgba(23,61,57,0.09);
+  box-shadow: 0 15px 35px rgba(16,42,86,0.09);
 }
 
 .product-art {
   min-height: 155px;
-  background: linear-gradient(135deg, #e6f2ed, #f5faf7);
+  background: linear-gradient(135deg, #EAF2FF, #f5faf7);
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -554,7 +554,7 @@ button {
   color: var(--primary);
   font-size: 25px;
   font-weight: 800;
-  box-shadow: 0 8px 25px rgba(23,61,57,0.08);
+  box-shadow: 0 8px 25px rgba(16,42,86,0.08);
 }
 
 .product-category {
@@ -651,7 +651,7 @@ button {
 .quality-section {
   display: block;
   width: 100%;
-  background: #f5f8f7;
+  background: #F4F7FC;
   padding: 80px 0;
 }
 
@@ -663,16 +663,16 @@ button {
 .quality-heading h2 {
   font-family: 'Manrope', sans-serif;
   font-size: clamp(32px, 4vw, 46px);
-  color: #173d39;
+  color: #102A56;
   margin: 15px 0;
 }
 
 .quality-heading h2 span {
-  color: #176c66;
+  color: #155EEF;
 }
 
 .quality-heading p {
-  color: #718582;
+  color: #68778F;
   font-size: 14px;
   line-height: 1.9;
 }
@@ -687,7 +687,7 @@ button {
 .quality-value-card {
   background: white;
   padding: 30px 22px;
-  border: 1px solid #e3eeeb;
+  border: 1px solid #DFE7F2;
   border-radius: 10px;
   min-height: 245px;
   box-sizing: border-box;
@@ -696,31 +696,31 @@ button {
 
 .quality-value-card:hover {
   transform: translateY(-5px);
-  box-shadow: 0 12px 30px rgba(23,61,57,0.08);
+  box-shadow: 0 12px 30px rgba(16,42,86,0.08);
 }
 
 .quality-number {
   display: block;
-  color: #176c66;
+  color: #155EEF;
   font-size: 12px;
   font-weight: 800;
 }
 
 .quality-icon {
-  color: #176c66;
+  color: #155EEF;
   font-size: 24px;
   font-weight: 800;
   margin-top: 25px;
 }
 
 .quality-value-card h3 {
-  color: #173d39;
+  color: #102A56;
   font-size: 17px;
   margin: 15px 0 10px;
 }
 
 .quality-value-card p {
-  color: #718582;
+  color: #68778F;
   font-size: 13px;
   line-height: 1.7;
 }
@@ -730,7 +730,7 @@ button {
 ========================================= */
 
 .inquiry-section {
-  background: #f5f8f7;
+  background: #F4F7FC;
   padding: 90px 0;
 }
 
@@ -742,16 +742,16 @@ button {
 .inquiry-heading h2 {
   font-family: 'Manrope', sans-serif;
   font-size: clamp(32px, 4vw, 46px);
-  color: #173d39;
+  color: #102A56;
   margin: 15px 0;
 }
 
 .inquiry-heading h2 span {
-  color: #176c66;
+  color: #155EEF;
 }
 
 .inquiry-heading p {
-  color: #718582;
+  color: #68778F;
   font-size: 14px;
   line-height: 1.8;
 }
@@ -766,7 +766,7 @@ button {
 /* INQUIRY INFORMATION */
 
 .inquiry-info {
-  background: linear-gradient(145deg, #176c66, #173d39);
+  background: linear-gradient(145deg, #155EEF, #102A56);
   color: white;
   padding: 40px 30px;
   border-radius: 12px;
@@ -778,7 +778,7 @@ button {
 }
 
 .inquiry-info > p {
-  color: #c5d8d3;
+  color: #DCE7FF;
   font-size: 14px;
   line-height: 1.8;
   margin-bottom: 35px;
@@ -791,7 +791,7 @@ button {
 }
 
 .inquiry-feature > span {
-  color: #8dd3bd;
+  color: #B8D0FF;
   font-size: 20px;
   font-weight: 800;
 }
@@ -803,7 +803,7 @@ button {
 }
 
 .inquiry-feature p {
-  color: #c5d8d3;
+  color: #DCE7FF;
   font-size: 13px;
   line-height: 1.7;
 }
@@ -813,19 +813,19 @@ button {
 .inquiry-form {
   background: white;
   padding: 35px;
-  border: 1px solid #e3eeeb;
+  border: 1px solid #DFE7F2;
   border-radius: 12px;
-  box-shadow: 0 10px 35px rgba(23,61,57,0.04);
+  box-shadow: 0 10px 35px rgba(16,42,86,0.04);
 }
 
 .inquiry-form h3 {
-  color: #173d39;
+  color: #102A56;
   font-size: 25px;
   margin-bottom: 8px;
 }
 
 .inquiry-form > p {
-  color: #718582;
+  color: #68778F;
   font-size: 13px;
   margin-bottom: 25px;
 }
@@ -846,7 +846,7 @@ button {
 .form-group label {
   font-size: 13px;
   font-weight: 700;
-  color: #173d39;
+  color: #102A56;
 }
 
 .form-group input,
@@ -854,10 +854,10 @@ button {
 .form-group textarea {
   width: 100%;
   padding: 13px 14px;
-  border: 1px solid #dce8e4;
+  border: 1px solid #DFE7F2;
   border-radius: 7px;
   font-size: 14px;
-  color: #173d39;
+  color: #102A56;
   background: white;
   outline: none;
   transition: border-color 0.3s, box-shadow 0.3s;
@@ -865,14 +865,14 @@ button {
 
 .form-group input::placeholder,
 .form-group textarea::placeholder {
-  color: #a0afaa;
+  color: #8997AD;
 }
 
 .form-group input:focus,
 .form-group select:focus,
 .form-group textarea:focus {
-  border-color: #176c66;
-  box-shadow: 0 0 0 3px rgba(23,108,102,0.08);
+  border-color: #155EEF;
+  box-shadow: 0 0 0 3px rgba(21,94,239,0.08);
 }
 
 .form-group textarea {
@@ -920,7 +920,7 @@ button {
 ========================================= */
 
 .footer {
-  background: #102f2c;
+  background: #0B1F42;
   color: white;
   padding: 30px 0;
 }
@@ -937,16 +937,16 @@ button {
 }
 
 .footer .brand small {
-  color: #a6c3b9;
+  color: #AFC2E0;
 }
 
 .footer p {
-  color: #b9cec5;
+  color: #C8D6EC;
   font-size: 12px;
 }
 
 .footer > .container > a:last-child {
-  color: #a6d8c7;
+  color: #B8D0FF;
   font-size: 12px;
   font-weight: 700;
 }
@@ -1192,7 +1192,7 @@ a:focus-visible,
 input:focus-visible,
 select:focus-visible,
 textarea:focus-visible {
-  outline: 2px solid #176c66;
+  outline: 2px solid #155EEF;
   outline-offset: 3px;
 }
 
@@ -1209,4 +1209,61 @@ textarea:focus-visible {
     animation-duration: 0.01ms !important;
   }
 
+}
+
+/* DIVINE PHARMA LOGO */
+
+.brand {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+  flex-shrink: 0;
+}
+
+.brand-logo {
+  width: 230px;
+  height: auto;
+  max-height: 85px;
+  object-fit: contain;
+  display: block;
+}
+
+.footer-logo {
+  width: 190px;
+  height: auto;
+  max-height: 70px;
+  object-fit: contain;
+  display: block;
+}
+
+.header .nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+}
+
+@media (max-width: 768px) {
+  .brand-logo {
+    width: 180px;
+    max-height: 65px;
+  }
+
+  .footer-logo {
+    width: 160px;
+  }
+
+  .header .nav {
+    flex-wrap: wrap;
+  }
+}
+
+@media (max-width: 480px) {
+  .brand-logo {
+    width: 155px;
+  }
+
+  .footer-logo {
+    width: 145px;
+  }
 }
